@@ -1,0 +1,6 @@
+---
+description: Drone Security Analyst PoC conventions
+alwaysApply: true
+---
+Follow AGENTS.md. Alerts come only from the rule engine; models describe, never decide. Tests are offline
+(`python -m pytest`). Scenario time is a virtual clock: no `datetime.now()` in the pipeline. OpenRouter free models only.

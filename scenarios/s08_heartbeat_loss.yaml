@@ -1,0 +1,9 @@
+id: s08_heartbeat_loss
+name: Telemetry gap
+day: "2026-06-01"
+telemetry:
+  samples:
+    - {t: "12:00:00", zone: dock, battery: 80}
+    - {t: "12:00:15", zone: dock, battery: 80}
+expected:
+  alert_rules: [HEARTBEAT_LOSS]

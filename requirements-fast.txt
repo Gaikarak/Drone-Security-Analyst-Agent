@@ -1,0 +1,2 @@
+# Optional: ONNX embedder (no PyTorch). The app falls back to HashEmbedder when it is missing.
+fastembed>=0.3

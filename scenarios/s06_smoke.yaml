@@ -1,0 +1,9 @@
+id: s06_smoke
+name: Smoke at the warehouse
+day: "2026-06-01"
+frames:
+  - t: "11:00:00"
+    text: "smoke at warehouse"
+expected:
+  alert_rules: [SAFETY_SMOKE]
+  severity: critical

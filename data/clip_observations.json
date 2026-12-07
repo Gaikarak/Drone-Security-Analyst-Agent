@@ -1,0 +1,16 @@
+{
+  "source": "fixture",
+  "calls": 0,
+  "captions": [
+    {
+      "t": 0,
+      "caption": "A driveway with a light-colored sedan parked near a garage door.",
+      "labels": ["vehicle"]
+    },
+    {
+      "t": 8,
+      "caption": "The same driveway is empty and the garage door is closed.",
+      "labels": []
+    }
+  ]
+}

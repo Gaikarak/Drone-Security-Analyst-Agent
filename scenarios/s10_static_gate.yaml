@@ -1,0 +1,12 @@
+id: s10_static_gate
+name: Static dock for one thousand frames
+day: "2026-06-01"
+frames:
+  - t: "12:00:00"
+    text: "empty dock"
+    repeat: 1000
+    step_s: 1
+expected:
+  alert_rules: []
+  frame_count: 1000
+  max_pass_rate: 0.15

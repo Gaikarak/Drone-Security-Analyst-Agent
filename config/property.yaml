@@ -1,0 +1,22 @@
+name: North Warehouse
+hours:
+  open: "06:00"
+  close: "20:00"
+visit_gap_s: 1800
+presence_ttl_s: 90
+heartbeat_loss_s: 10
+heartbeat_max_s: 120
+gate:
+  heartbeat_s: 30
+baseline:
+  garage:
+    vehicle: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  main_gate:
+    vehicle: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    person: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  warehouse:
+    vehicle: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  dock:
+    vehicle: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  perimeter_fence:
+    person: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]

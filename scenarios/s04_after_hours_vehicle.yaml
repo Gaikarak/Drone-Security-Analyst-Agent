@@ -1,0 +1,8 @@
+id: s04_after_hours_vehicle
+name: Unknown car at the garage at 02:00
+day: "2026-06-01"
+frames:
+  - t: "02:00:00"
+    text: "grey Toyota Camry at garage"
+expected:
+  alert_rules: [AFTER_HOURS_VEHICLE, GARAGE_NIGHT_ANOMALY]

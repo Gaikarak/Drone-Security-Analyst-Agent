@@ -1,0 +1,6 @@
+entities:
+  - type: vehicle
+    color: white
+    make: Honda
+    model: Civic
+    note: Day-shift staff car

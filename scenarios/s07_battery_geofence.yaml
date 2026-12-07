@@ -1,0 +1,9 @@
+id: s07_battery_geofence
+name: Low battery and a geofence breach
+day: "2026-06-01"
+telemetry:
+  samples:
+    - {t: "12:00:00", zone: dock, battery: 18, alt: 40}
+    - {t: "12:00:01", outside: true, battery: 12, alt: 40}
+expected:
+  alert_rules: [DRONE_BATTERY_LOW, GEOFENCE_BREACH]

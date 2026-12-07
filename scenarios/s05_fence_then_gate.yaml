@@ -1,0 +1,12 @@
+id: s05_fence_then_gate
+name: Person moves from the fence to the gate
+day: "2026-06-01"
+frames:
+  - t: "22:00:00"
+    text: "person at perimeter_fence"
+  - t: "22:04:00"
+    text: "person at main_gate"
+expected:
+  alert_rules: [FENCE_THEN_GATE]
+  severity: critical
+  entity_count: 1

@@ -1,0 +1,14 @@
+id: s02_loiter_gate
+name: Person loiters at the gate after midnight
+day: "2026-06-01"
+frames:
+  - t: "00:00:00"
+    text: "person at main_gate"
+    repeat: 19
+    step_s: 10
+expected:
+  alert_rules: [LOITER_GATE]
+  alert_count: 1
+  severity: high
+  status: open
+  alert_time: "00:01:00"

@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "property"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.010, 37.000],
+          [-121.990, 37.000],
+          [-121.990, 37.012],
+          [-122.010, 37.012],
+          [-122.010, 37.000]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "main_gate"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.009, 37.001],
+          [-122.007, 37.001],
+          [-122.007, 37.003],
+          [-122.009, 37.003],
+          [-122.009, 37.001]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "garage"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.009, 37.005],
+          [-122.007, 37.005],
+          [-122.007, 37.007],
+          [-122.009, 37.007],
+          [-122.009, 37.005]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "perimeter_fence"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.006, 37.001],
+          [-122.004, 37.001],
+          [-122.004, 37.003],
+          [-122.006, 37.003],
+          [-122.006, 37.001]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "warehouse"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.006, 37.005],
+          [-122.004, 37.005],
+          [-122.004, 37.007],
+          [-122.006, 37.007],
+          [-122.006, 37.005]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "dock"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.003, 37.001],
+          [-122.001, 37.001],
+          [-122.001, 37.003],
+          [-122.003, 37.003],
+          [-122.003, 37.001]
+        ]]
+      }
+    }
+  ]
+}

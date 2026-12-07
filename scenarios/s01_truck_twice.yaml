@@ -1,0 +1,19 @@
+id: s01_truck_twice
+name: Blue F150 enters twice
+day: "2026-06-01"
+frames:
+  - t: "09:00:00"
+    text: "blue Ford F150 at main_gate"
+  - t: "15:00:00"
+    text: "blue Ford F150 at main_gate"
+telemetry:
+  interval_s: 1
+  windows:
+    - {t_start: "09:00:00", t_end: "09:00:04", zone: main_gate}
+    - {t_start: "15:00:00", t_end: "15:00:04", zone: main_gate}
+expected:
+  entity_count: 1
+  label_text: Blue Ford F150
+  visit_count: 2
+  alert_rules: [UNKNOWN_VEHICLE_REPEAT]
+  telemetry_count: 10

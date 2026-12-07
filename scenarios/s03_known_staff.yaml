@@ -1,0 +1,10 @@
+id: s03_known_staff
+name: Known staff car during the day
+day: "2026-06-01"
+frames:
+  - t: "14:00:00"
+    text: "white Honda Civic at garage"
+expected:
+  alert_rules: []
+  known: true
+  label_text: White Honda Civic

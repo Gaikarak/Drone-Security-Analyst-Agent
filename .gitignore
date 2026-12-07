@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+web/dist/
+data/llm_cache/
+data/qdrant/
+data/demo.sqlite*
+.env

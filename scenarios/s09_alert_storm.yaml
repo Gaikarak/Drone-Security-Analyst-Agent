@@ -1,0 +1,13 @@
+id: s09_alert_storm
+name: Ten minute loiter must not spam alerts
+day: "2026-06-01"
+frames:
+  - t: "00:00:00"
+    text: "person at main_gate"
+    repeat: 601
+    step_s: 1
+expected:
+  alert_rules: [LOITER_GATE]
+  alert_count: 1
+  severity: critical
+  status: escalated

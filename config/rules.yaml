@@ -1,0 +1,49 @@
+rules:
+  - id: LOITER_GATE
+    type: zone_dwell
+    when: {label: person, zone: main_gate, dwell_s: 60}
+    schedule: {after_hours: true}
+    severity: high
+  - id: AFTER_HOURS_VEHICLE
+    type: presence_in_window
+    when: {label: vehicle}
+    schedule: {outside: "06:00-20:00"}
+    severity: medium
+    suppress_if_known: true
+  - id: UNKNOWN_VEHICLE_REPEAT
+    type: repeat_visit
+    when: {label: vehicle, known: false, visits_gte: 2}
+    severity: medium
+    suppress_if_known: true
+  - id: FENCE_THEN_GATE
+    type: sequence
+    steps:
+      - {label: person, zone: perimeter_fence}
+      - {label: person, zone: main_gate}
+    within_s: 300
+    severity: critical
+  - id: SAFETY_SMOKE
+    type: activity_match
+    when: {activity_any: [smoke, fire, flames]}
+    severity: critical
+  - id: DRONE_BATTERY_LOW
+    type: telemetry_threshold
+    when: {metric: battery, below: 15}
+    severity: high
+  - id: GEOFENCE_BREACH
+    type: telemetry_threshold
+    when: {metric: zone, outside_property: true}
+    severity: high
+  - id: ALTITUDE_DEVIATION
+    type: telemetry_threshold
+    when: {metric: alt, above: 120}
+    severity: medium
+  - id: HEARTBEAT_LOSS
+    type: heartbeat_loss
+    when: {gap_s: 10}
+    severity: high
+  - id: GARAGE_NIGHT_ANOMALY
+    type: anomaly_vs_baseline
+    when: {label: vehicle}
+    severity: medium
+    suppress_if_known: true

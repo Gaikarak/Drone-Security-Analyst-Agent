@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from clip_runs import import_runs
+
 from analyst.config import AppConfig
 from analyst.index.sql import Indexer
 from analyst.index.vector import QdrantVectorStore, build_embedder
@@ -31,7 +33,8 @@ def main() -> None:
     vectors = QdrantVectorStore(str(data / "qdrant"), build_embedder(prefer_fast))
     indexer = Indexer(str(data / "demo.sqlite"), vectors)
     ids = seed_all(config, indexer)
-    print(f"seeded {len(ids)} runs into {data / 'demo.sqlite'} (vectors: {vectors.count()} points)")
+    clips = import_runs(indexer, ROOT)  # frozen real-video runs; no network, no VLM
+    print(f"seeded {len(ids)} runs + {len(clips)} clip runs into {data / 'demo.sqlite'} (vectors: {vectors.count()} points)")
     indexer.conn.close()
     vectors.client.close()
 

@@ -1,0 +1,1395 @@
+{
+ "clip_video_32678": {
+  "alerts": [
+   {
+    "alert_id": "a1",
+    "dedupe_key": "INTRUSION_ATTEMPT|activity|perimeter_fence",
+    "entity_id": null,
+    "evidence_json": "[\"clip_video_32678-0003\", \"clip_video_32678-0006\"]",
+    "explanation": "INTRUSION_ATTEMPT (critical): drone at perimeter_fence at 02:00:05. Activity 'climbing', 'forced_entry' seen in 2 frames within 10s. Evidence frames: clip_video_32678-0003, clip_video_32678-0006.",
+    "recommended_action": "Possible break-in or climbing. Send security now and review the evidence frames.",
+    "rule_id": "INTRUSION_ATTEMPT",
+    "run_id": "clip_video_32678",
+    "severity": "critical",
+    "status": "open",
+    "ts": "2026-06-01T02:00:05",
+    "zone": "perimeter_fence"
+   }
+  ],
+  "entities": [
+   {
+    "attrs_json": "{\"color\": \"black\"}",
+    "entity_id": "e1",
+    "first_seen": "2026-06-01T02:00:01",
+    "known": 0,
+    "label_text": "Black",
+    "last_seen": "2026-06-01T02:00:10",
+    "run_id": "clip_video_32678",
+    "type": "person",
+    "visit_count": 1
+   },
+   {
+    "attrs_json": "{\"color\": \"black\"}",
+    "entity_id": "e2",
+    "first_seen": "2026-06-01T02:00:01",
+    "known": 0,
+    "label_text": "Black",
+    "last_seen": "2026-06-01T02:00:10",
+    "run_id": "clip_video_32678",
+    "type": "person",
+    "visit_count": 1
+   }
+  ],
+  "events": [
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0001\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:00\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0001.jpg\", \"caption\": \"The security camera frame is completely black with no visible content.\", \"objects\": [], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0001\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 0
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0002\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:01\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0002.jpg\", \"caption\": \"Two people dressed in black are standing together on a concrete surface at night.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0002\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 1
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0003\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:02\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0003.jpg\", \"caption\": \"Two individuals dressed in black are standing by a white wall, with one bending down to manipulate the bottom corner of the structure.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0003\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 2
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0004\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:03\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0004.jpg\", \"caption\": \"Two people dressed in black crouch near a white wall at night.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0004\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 3
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0005\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:04\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0005.jpg\", \"caption\": \"Two people dressed in black crouch near a white wall at night.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_32678-0005\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 4
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0006\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:05\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0006.jpg\", \"caption\": \"Two people in dark clothing crouch near a wall.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0006\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 5
+   },
+   {
+    "payload": "{\"type\": \"alert\", \"alert\": {\"alert_id\": \"a1\", \"rule_id\": \"INTRUSION_ATTEMPT\", \"severity\": \"critical\", \"ts\": \"2026-06-01T02:00:05\", \"entity_id\": null, \"zone\": \"perimeter_fence\", \"explanation\": \"INTRUSION_ATTEMPT (critical): drone at perimeter_fence at 02:00:05. Activity 'climbing', 'forced_entry' seen in 2 frames within 10s. Evidence frames: clip_video_32678-0003, clip_video_32678-0006.\", \"recommended_action\": \"Possible break-in or climbing. Send security now and review the evidence frames.\", \"evidence_frame_ids\": [\"clip_video_32678-0003\", \"clip_video_32678-0006\"], \"dedupe_key\": \"INTRUSION_ATTEMPT|activity|perimeter_fence\", \"status\": \"open\", \"run_id\": \"clip_video_32678\"}}",
+    "run_id": "clip_video_32678",
+    "seq": 6
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0007\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:06\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0007.jpg\", \"caption\": \"Two people dressed in black are crouching near a wall on a concrete patio.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0007\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 7
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0008\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:07\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0008.jpg\", \"caption\": \"Two individuals dressed in dark clothing are crouching beside a white wall and gate structure.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0008\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 8
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0009\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:08\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0009.jpg\", \"caption\": \"Two people dressed in black are crouching near a white gate structure.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0009\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 9
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0010\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:09\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0010.jpg\", \"caption\": \"Two people dressed in black are standing near the corner of a building at night.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0010\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 10
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_32678-0011\", \"run_id\": \"clip_video_32678\", \"ts\": \"2026-06-01T02:00:10\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_32678\\\\0011.jpg\", \"caption\": \"Two individuals dressed in dark clothing are seen on a concrete surface next to a wall, with one appearing to scale it.\", \"objects\": [{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"perimeter_fence\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_32678-0011\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_32678",
+    "seq": 11
+   },
+   {
+    "payload": "{\"type\": \"summary\", \"summary\": {\"id\": \"clip_video_32678-d0\", \"run_id\": \"clip_video_32678\", \"level\": 3, \"t_start\": \"2026-06-01T02:00:00\", \"t_end\": \"2026-06-01T02:00:10\", \"text\": \"Between 02:00:00 and 02:00:10: Black (1 visits), Black (1 visits). Zones: perimeter_fence. critical alert INTRUSION_ATTEMPT\"}}",
+    "run_id": "clip_video_32678",
+    "seq": 12
+   }
+  ],
+  "frames": [
+   {
+    "caption": "The security camera frame is completely black with no visible content.",
+    "frame_id": "clip_video_32678-0001",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0001.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_32678-0001",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:00",
+    "vector_id": 1778221592294396749,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people dressed in black are standing together on a concrete surface at night.",
+    "frame_id": "clip_video_32678-0002",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0002.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0002",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:01",
+    "vector_id": 883218096754126818,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two individuals dressed in black are standing by a white wall, with one bending down to manipulate the bottom corner of the structure.",
+    "frame_id": "clip_video_32678-0003",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0003.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0003",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:02",
+    "vector_id": 4928270531344005248,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people dressed in black crouch near a white wall at night.",
+    "frame_id": "clip_video_32678-0004",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0004.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0004",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:03",
+    "vector_id": 2458424846322826895,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people dressed in black crouch near a white wall at night.",
+    "frame_id": "clip_video_32678-0005",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0005.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0005",
+    "run_id": "clip_video_32678",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:04",
+    "vector_id": 7006735236160182459,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people in dark clothing crouch near a wall.",
+    "frame_id": "clip_video_32678-0006",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0006.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0006",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:05",
+    "vector_id": 585517558190704311,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people dressed in black are crouching near a wall on a concrete patio.",
+    "frame_id": "clip_video_32678-0007",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0007.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0007",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:06",
+    "vector_id": 7374334671769698671,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two individuals dressed in dark clothing are crouching beside a white wall and gate structure.",
+    "frame_id": "clip_video_32678-0008",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0008.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0008",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:07",
+    "vector_id": 4224086867013467178,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people dressed in black are crouching near a white gate structure.",
+    "frame_id": "clip_video_32678-0009",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0009.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0009",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:08",
+    "vector_id": 8444492914523970292,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two people dressed in black are standing near the corner of a building at night.",
+    "frame_id": "clip_video_32678-0010",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0010.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0010",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:09",
+    "vector_id": 2157722017196015315,
+    "zone": "perimeter_fence"
+   },
+   {
+    "caption": "Two individuals dressed in dark clothing are seen on a concrete surface next to a wall, with one appearing to scale it.",
+    "frame_id": "clip_video_32678-0011",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_32678/0011.jpg",
+    "objects_json": "[{\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}, {\"label\": \"person\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_32678-0011",
+    "run_id": "clip_video_32678",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:10",
+    "vector_id": 7435169998363378274,
+    "zone": "perimeter_fence"
+   }
+  ],
+  "runs": [
+   {
+    "run_id": "clip_video_32678",
+    "scenario_id": "clip_video_32678",
+    "stats_json": "{\"frames\": 11, \"processed\": 11, \"gated\": 0, \"pass_rate\": 1.0, \"telemetry\": 0, \"alerts\": 1}",
+    "summary": "Between 02:00:00 and 02:00:10: Black (1 visits), Black (1 visits). Zones: perimeter_fence. critical alert INTRUSION_ATTEMPT"
+   }
+  ],
+  "sightings": [
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0002",
+    "id": "s1",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:01",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0006",
+    "id": "s10",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:05",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0007",
+    "id": "s11",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:06",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0007",
+    "id": "s12",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:06",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0008",
+    "id": "s13",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:07",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0008",
+    "id": "s14",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:07",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0009",
+    "id": "s15",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:08",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0009",
+    "id": "s16",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:08",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0010",
+    "id": "s17",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:09",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0010",
+    "id": "s18",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:09",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0011",
+    "id": "s19",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:10",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0002",
+    "id": "s2",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:01",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0011",
+    "id": "s20",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:10",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0003",
+    "id": "s3",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:02",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0003",
+    "id": "s4",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:02",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0004",
+    "id": "s5",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:03",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0004",
+    "id": "s6",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:03",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0005",
+    "id": "s7",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:04",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0005",
+    "id": "s8",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:04",
+    "zone": "perimeter_fence"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0006",
+    "id": "s9",
+    "run_id": "clip_video_32678",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:05",
+    "zone": "perimeter_fence"
+   }
+  ],
+  "summaries": [
+   {
+    "id": "clip_video_32678-d0",
+    "level": 3,
+    "run_id": "clip_video_32678",
+    "t_end": "2026-06-01T02:00:10",
+    "t_start": "2026-06-01T02:00:00",
+    "text": "Between 02:00:00 and 02:00:10: Black (1 visits), Black (1 visits). Zones: perimeter_fence. critical alert INTRUSION_ATTEMPT"
+   },
+   {
+    "id": "clip_video_32678-h0",
+    "level": 2,
+    "run_id": "clip_video_32678",
+    "t_end": "2026-06-01T02:00:00",
+    "t_start": "2026-06-01T02:00:00",
+    "text": "02:00: The security camera frame is completely black with no visible content. | Two people dressed in black are standing together on a concrete surface at night. | Two individuals dressed in black are standing by a white wall, with one bending down to manipulate the bottom corner of the structure. | Two people dressed in black crouch near a white wall at night. | Two people in dark clothing crouch near a wall. | Two people dressed in black are crouching near a wall on a concrete patio."
+   },
+   {
+    "id": "clip_video_32678-m0",
+    "level": 1,
+    "run_id": "clip_video_32678",
+    "t_end": "2026-06-01T02:00:00",
+    "t_start": "2026-06-01T02:00:00",
+    "text": "02:00: The security camera frame is completely black with no visible content. | Two people dressed in black are standing together on a concrete surface at night. | Two individuals dressed in black are standing by a white wall, with one bending down to manipulate the bottom corner of the structure. | Two people dressed in black crouch near a white wall at night. | Two people in dark clothing crouch near a wall. | Two people dressed in black are crouching near a wall on a concrete patio."
+   }
+  ],
+  "telemetry": [],
+  "visits": [
+   {
+    "entity_id": "e1",
+    "frame_id": "clip_video_32678-0002",
+    "id": "v1",
+    "run_id": "clip_video_32678",
+    "t_end": "2026-06-01T02:00:10",
+    "t_start": "2026-06-01T02:00:01",
+    "zone": "perimeter_fence"
+   },
+   {
+    "entity_id": "e2",
+    "frame_id": "clip_video_32678-0002",
+    "id": "v2",
+    "run_id": "clip_video_32678",
+    "t_end": "2026-06-01T02:00:10",
+    "t_start": "2026-06-01T02:00:01",
+    "zone": "perimeter_fence"
+   }
+  ]
+ },
+ "clip_video_36386": {
+  "alerts": [
+   {
+    "alert_id": "a1",
+    "dedupe_key": "AFTER_HOURS_VEHICLE|e1|main_gate",
+    "entity_id": "e1",
+    "evidence_json": "[\"clip_video_36386-0016\"]",
+    "explanation": "AFTER_HOURS_VEHICLE (medium): e1 at main_gate at 02:00:15. Present outside the operating window. Evidence frames: clip_video_36386-0016.",
+    "recommended_action": "Confirm the vehicle is not on the allowlist before anyone approaches it.",
+    "rule_id": "AFTER_HOURS_VEHICLE",
+    "run_id": "clip_video_36386",
+    "severity": "medium",
+    "status": "open",
+    "ts": "2026-06-01T02:00:15",
+    "zone": "main_gate"
+   },
+   {
+    "alert_id": "a2",
+    "dedupe_key": "GARAGE_NIGHT_ANOMALY|e1|main_gate",
+    "entity_id": "e1",
+    "evidence_json": "[\"clip_video_36386-0016\"]",
+    "explanation": "GARAGE_NIGHT_ANOMALY (medium): e1 at main_gate at 02:00:15. Hour 02 is outside the seeded baseline for main_gate. Evidence frames: clip_video_36386-0016.",
+    "recommended_action": "Garage activity is outside the normal pattern of life. Inspect before approaching.",
+    "rule_id": "GARAGE_NIGHT_ANOMALY",
+    "run_id": "clip_video_36386",
+    "severity": "medium",
+    "status": "open",
+    "ts": "2026-06-01T02:00:15",
+    "zone": "main_gate"
+   },
+   {
+    "alert_id": "a3",
+    "dedupe_key": "AFTER_HOURS_VEHICLE|e2|main_gate",
+    "entity_id": "e2",
+    "evidence_json": "[\"clip_video_36386-0017\"]",
+    "explanation": "AFTER_HOURS_VEHICLE (medium): e2 at main_gate at 02:00:16. Present outside the operating window. Evidence frames: clip_video_36386-0017.",
+    "recommended_action": "Confirm the vehicle is not on the allowlist before anyone approaches it.",
+    "rule_id": "AFTER_HOURS_VEHICLE",
+    "run_id": "clip_video_36386",
+    "severity": "medium",
+    "status": "open",
+    "ts": "2026-06-01T02:00:16",
+    "zone": "main_gate"
+   },
+   {
+    "alert_id": "a4",
+    "dedupe_key": "GARAGE_NIGHT_ANOMALY|e2|main_gate",
+    "entity_id": "e2",
+    "evidence_json": "[\"clip_video_36386-0017\"]",
+    "explanation": "GARAGE_NIGHT_ANOMALY (medium): e2 at main_gate at 02:00:16. Hour 02 is outside the seeded baseline for main_gate. Evidence frames: clip_video_36386-0017.",
+    "recommended_action": "Garage activity is outside the normal pattern of life. Inspect before approaching.",
+    "rule_id": "GARAGE_NIGHT_ANOMALY",
+    "run_id": "clip_video_36386",
+    "severity": "medium",
+    "status": "open",
+    "ts": "2026-06-01T02:00:16",
+    "zone": "main_gate"
+   }
+  ],
+  "entities": [
+   {
+    "attrs_json": "{\"kind\": \"car\", \"color\": \"black\"}",
+    "entity_id": "e1",
+    "first_seen": "2026-06-01T02:00:15",
+    "known": 0,
+    "label_text": "Black",
+    "last_seen": "2026-06-01T02:00:27",
+    "run_id": "clip_video_36386",
+    "type": "vehicle",
+    "visit_count": 1
+   },
+   {
+    "attrs_json": "{\"kind\": \"car\", \"color\": \"dark red\"}",
+    "entity_id": "e2",
+    "first_seen": "2026-06-01T02:00:16",
+    "known": 0,
+    "label_text": "Dark red",
+    "last_seen": "2026-06-01T02:00:23",
+    "run_id": "clip_video_36386",
+    "type": "vehicle",
+    "visit_count": 1
+   }
+  ],
+  "events": [
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0001\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:00\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0001.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0001\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 0
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0002\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:01\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0002.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0002\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 1
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0003\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:02\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0003.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0003\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 2
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0004\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:03\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0004.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0004\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 3
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0005\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:04\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0005.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0005\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 4
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0006\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:05\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0006.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0006\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 5
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0007\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:06\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0007.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0007\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 6
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0008\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:07\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0008.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0008\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 7
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0009\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:08\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0009.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0009\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 8
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0010\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:09\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0010.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0010\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 9
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0011\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:10\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0011.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0011\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 10
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0012\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:11\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0012.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0012\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 11
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0013\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:12\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0013.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0013\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 12
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0014\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:13\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0014.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0014\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 13
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0015\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:14\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0015.jpg\", \"caption\": \"A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.\", \"objects\": [], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0015\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 14
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0016\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:15\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0016.jpg\", \"caption\": \"A dark car drives through a parking lot at night with its taillights illuminated.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0016\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 15
+   },
+   {
+    "payload": "{\"type\": \"alert\", \"alert\": {\"alert_id\": \"a1\", \"rule_id\": \"AFTER_HOURS_VEHICLE\", \"severity\": \"medium\", \"ts\": \"2026-06-01T02:00:15\", \"entity_id\": \"e1\", \"zone\": \"main_gate\", \"explanation\": \"AFTER_HOURS_VEHICLE (medium): e1 at main_gate at 02:00:15. Present outside the operating window. Evidence frames: clip_video_36386-0016.\", \"recommended_action\": \"Confirm the vehicle is not on the allowlist before anyone approaches it.\", \"evidence_frame_ids\": [\"clip_video_36386-0016\"], \"dedupe_key\": \"AFTER_HOURS_VEHICLE|e1|main_gate\", \"status\": \"open\", \"run_id\": \"clip_video_36386\"}}",
+    "run_id": "clip_video_36386",
+    "seq": 16
+   },
+   {
+    "payload": "{\"type\": \"alert\", \"alert\": {\"alert_id\": \"a2\", \"rule_id\": \"GARAGE_NIGHT_ANOMALY\", \"severity\": \"medium\", \"ts\": \"2026-06-01T02:00:15\", \"entity_id\": \"e1\", \"zone\": \"main_gate\", \"explanation\": \"GARAGE_NIGHT_ANOMALY (medium): e1 at main_gate at 02:00:15. Hour 02 is outside the seeded baseline for main_gate. Evidence frames: clip_video_36386-0016.\", \"recommended_action\": \"Garage activity is outside the normal pattern of life. Inspect before approaching.\", \"evidence_frame_ids\": [\"clip_video_36386-0016\"], \"dedupe_key\": \"GARAGE_NIGHT_ANOMALY|e1|main_gate\", \"status\": \"open\", \"run_id\": \"clip_video_36386\"}}",
+    "run_id": "clip_video_36386",
+    "seq": 17
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0017\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:16\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0017.jpg\", \"caption\": \"A dark red car drives along a curved road at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0017\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 18
+   },
+   {
+    "payload": "{\"type\": \"alert\", \"alert\": {\"alert_id\": \"a3\", \"rule_id\": \"AFTER_HOURS_VEHICLE\", \"severity\": \"medium\", \"ts\": \"2026-06-01T02:00:16\", \"entity_id\": \"e2\", \"zone\": \"main_gate\", \"explanation\": \"AFTER_HOURS_VEHICLE (medium): e2 at main_gate at 02:00:16. Present outside the operating window. Evidence frames: clip_video_36386-0017.\", \"recommended_action\": \"Confirm the vehicle is not on the allowlist before anyone approaches it.\", \"evidence_frame_ids\": [\"clip_video_36386-0017\"], \"dedupe_key\": \"AFTER_HOURS_VEHICLE|e2|main_gate\", \"status\": \"open\", \"run_id\": \"clip_video_36386\"}}",
+    "run_id": "clip_video_36386",
+    "seq": 19
+   },
+   {
+    "payload": "{\"type\": \"alert\", \"alert\": {\"alert_id\": \"a4\", \"rule_id\": \"GARAGE_NIGHT_ANOMALY\", \"severity\": \"medium\", \"ts\": \"2026-06-01T02:00:16\", \"entity_id\": \"e2\", \"zone\": \"main_gate\", \"explanation\": \"GARAGE_NIGHT_ANOMALY (medium): e2 at main_gate at 02:00:16. Hour 02 is outside the seeded baseline for main_gate. Evidence frames: clip_video_36386-0017.\", \"recommended_action\": \"Garage activity is outside the normal pattern of life. Inspect before approaching.\", \"evidence_frame_ids\": [\"clip_video_36386-0017\"], \"dedupe_key\": \"GARAGE_NIGHT_ANOMALY|e2|main_gate\", \"status\": \"open\", \"run_id\": \"clip_video_36386\"}}",
+    "run_id": "clip_video_36386",
+    "seq": 20
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0018\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:17\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0018.jpg\", \"caption\": \"A dark red car with its brake lights illuminated is driving through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0018\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 21
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0019\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:18\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0019.jpg\", \"caption\": \"A dark red car with its brake lights illuminated is driving through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0019\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 22
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0020\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:19\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0020.jpg\", \"caption\": \"A dark red car with its brake lights illuminated is driving through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0020\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 23
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0021\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:20\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0021.jpg\", \"caption\": \"A dark red car drives through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0021\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 24
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0022\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:21\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0022.jpg\", \"caption\": \"A dark red car drives through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0022\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 25
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0023\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:22\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0023.jpg\", \"caption\": \"A dark red car drives through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0023\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 26
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0024\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:23\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0024.jpg\", \"caption\": \"A dark red car drives through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0024\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 27
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0025\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:24\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0025.jpg\", \"caption\": \"A black car drives through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0025\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 28
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0026\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:25\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0026.jpg\", \"caption\": \"A dark vehicle drives through a parking lot at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0026\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 29
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0027\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:26\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0027.jpg\", \"caption\": \"A dark car drives away on a curved road at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": true, \"gated\": false, \"observation_ref\": \"clip_video_36386-0027\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 30
+   },
+   {
+    "payload": "{\"type\": \"frame\", \"frame\": {\"frame_id\": \"clip_video_36386-0028\", \"run_id\": \"clip_video_36386\", \"ts\": \"2026-06-01T02:00:27\", \"source\": \"video\", \"image_path\": \"C:\\\\Users\\\\Akshat\\\\OneDrive\\\\Desktop\\\\DronePoc\\\\data\\\\clips\\\\frames\\\\clip_video_36386\\\\0028.jpg\", \"caption\": \"A dark car drives away on a curved road at night.\", \"objects\": [{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}], \"zone\": \"main_gate\", \"scene_changed\": false, \"gated\": false, \"observation_ref\": \"clip_video_36386-0028\", \"telemetry_id\": null}}",
+    "run_id": "clip_video_36386",
+    "seq": 31
+   },
+   {
+    "payload": "{\"type\": \"summary\", \"summary\": {\"id\": \"clip_video_36386-d0\", \"run_id\": \"clip_video_36386\", \"level\": 3, \"t_start\": \"2026-06-01T02:00:00\", \"t_end\": \"2026-06-01T02:00:27\", \"text\": \"Between 02:00:00 and 02:00:27: Black (1 visits), Dark red (1 visits). Zones: main_gate. medium alert AFTER_HOURS_VEHICLE; medium alert GARAGE_NIGHT_ANOMALY; medium alert AFTER_HOURS_VEHICLE; medium alert GARAGE_NIGHT_ANOMALY\"}}",
+    "run_id": "clip_video_36386",
+    "seq": 32
+   }
+  ],
+  "frames": [
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0001",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0001.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0001",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:00",
+    "vector_id": 3405816767601425546,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0002",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0002.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0002",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:01",
+    "vector_id": 3933642786964735284,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0003",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0003.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0003",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:02",
+    "vector_id": 3210986873788414257,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0004",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0004.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0004",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:03",
+    "vector_id": 1126444128208022904,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0005",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0005.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0005",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:04",
+    "vector_id": 1965683700393108201,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0006",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0006.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0006",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:05",
+    "vector_id": 7637171208289670639,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0007",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0007.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0007",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:06",
+    "vector_id": 3144135132318758641,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0008",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0008.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0008",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:07",
+    "vector_id": 8449451399358513787,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0009",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0009.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0009",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:08",
+    "vector_id": 6659253031453697954,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0010",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0010.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0010",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:09",
+    "vector_id": 4631691822711576194,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0011",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0011.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0011",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:10",
+    "vector_id": 6797475766061905726,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0012",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0012.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0012",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:11",
+    "vector_id": 846465702423650205,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0013",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0013.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0013",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:12",
+    "vector_id": 1624157747567608282,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0014",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0014.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0014",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:13",
+    "vector_id": 2919567886356067061,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+    "frame_id": "clip_video_36386-0015",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0015.jpg",
+    "objects_json": "[]",
+    "observation_ref": "clip_video_36386-0015",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:14",
+    "vector_id": 742565805011010207,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark car drives through a parking lot at night with its taillights illuminated.",
+    "frame_id": "clip_video_36386-0016",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0016.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0016",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:15",
+    "vector_id": 6909056549540978137,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car drives along a curved road at night.",
+    "frame_id": "clip_video_36386-0017",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0017.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0017",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:16",
+    "vector_id": 5318861561430189698,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car with its brake lights illuminated is driving through a parking lot at night.",
+    "frame_id": "clip_video_36386-0018",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0018.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0018",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:17",
+    "vector_id": 9165967586127133753,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car with its brake lights illuminated is driving through a parking lot at night.",
+    "frame_id": "clip_video_36386-0019",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0019.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0019",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:18",
+    "vector_id": 6361840752038371307,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car with its brake lights illuminated is driving through a parking lot at night.",
+    "frame_id": "clip_video_36386-0020",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0020.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"dark red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0020",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:19",
+    "vector_id": 5394321534925585798,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car drives through a parking lot at night.",
+    "frame_id": "clip_video_36386-0021",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0021.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0021",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:20",
+    "vector_id": 5368083620919520670,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car drives through a parking lot at night.",
+    "frame_id": "clip_video_36386-0022",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0022.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0022",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:21",
+    "vector_id": 2893073734493098240,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car drives through a parking lot at night.",
+    "frame_id": "clip_video_36386-0023",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0023.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0023",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:22",
+    "vector_id": 4384338504395864808,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark red car drives through a parking lot at night.",
+    "frame_id": "clip_video_36386-0024",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0024.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"red\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0024",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:23",
+    "vector_id": 8862636803845037224,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A black car drives through a parking lot at night.",
+    "frame_id": "clip_video_36386-0025",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0025.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0025",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:24",
+    "vector_id": 163283823310430229,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark vehicle drives through a parking lot at night.",
+    "frame_id": "clip_video_36386-0026",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0026.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0026",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:25",
+    "vector_id": 8557375187468690818,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark car drives away on a curved road at night.",
+    "frame_id": "clip_video_36386-0027",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0027.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0027",
+    "run_id": "clip_video_36386",
+    "scene_changed": 1,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:26",
+    "vector_id": 5975151608468150611,
+    "zone": "main_gate"
+   },
+   {
+    "caption": "A dark car drives away on a curved road at night.",
+    "frame_id": "clip_video_36386-0028",
+    "gated": 0,
+    "image_path": "data/clip_runs/frames/clip_video_36386/0028.jpg",
+    "objects_json": "[{\"label\": \"vehicle\", \"attrs\": {\"kind\": \"car\", \"color\": \"black\"}, \"zone\": null, \"bbox\": null, \"confidence\": 0.6, \"track_hint\": null}]",
+    "observation_ref": "clip_video_36386-0028",
+    "run_id": "clip_video_36386",
+    "scene_changed": 0,
+    "source": "video",
+    "telemetry_id": null,
+    "ts": "2026-06-01T02:00:27",
+    "vector_id": 5869726295514689203,
+    "zone": "main_gate"
+   }
+  ],
+  "runs": [
+   {
+    "run_id": "clip_video_36386",
+    "scenario_id": "clip_video_36386",
+    "stats_json": "{\"frames\": 28, \"processed\": 28, \"gated\": 0, \"pass_rate\": 1.0, \"telemetry\": 0, \"alerts\": 4}",
+    "summary": "Between 02:00:00 and 02:00:27: Black (1 visits), Dark red (1 visits). Zones: main_gate. medium alert AFTER_HOURS_VEHICLE; medium alert GARAGE_NIGHT_ANOMALY; medium alert AFTER_HOURS_VEHICLE; medium alert GARAGE_NIGHT_ANOMALY"
+   }
+  ],
+  "sightings": [
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_36386-0016",
+    "id": "s1",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:15",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_36386-0025",
+    "id": "s10",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:24",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_36386-0026",
+    "id": "s11",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:25",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_36386-0027",
+    "id": "s12",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:26",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e1",
+    "frame_id": "clip_video_36386-0028",
+    "id": "s13",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:27",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0017",
+    "id": "s2",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:16",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0018",
+    "id": "s3",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:17",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0019",
+    "id": "s4",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:18",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0020",
+    "id": "s5",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:19",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0021",
+    "id": "s6",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:20",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0022",
+    "id": "s7",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:21",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0023",
+    "id": "s8",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:22",
+    "zone": "main_gate"
+   },
+   {
+    "bbox_json": null,
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0024",
+    "id": "s9",
+    "run_id": "clip_video_36386",
+    "track_id": null,
+    "ts": "2026-06-01T02:00:23",
+    "zone": "main_gate"
+   }
+  ],
+  "summaries": [
+   {
+    "id": "clip_video_36386-d0",
+    "level": 3,
+    "run_id": "clip_video_36386",
+    "t_end": "2026-06-01T02:00:27",
+    "t_start": "2026-06-01T02:00:00",
+    "text": "Between 02:00:00 and 02:00:27: Black (1 visits), Dark red (1 visits). Zones: main_gate. medium alert AFTER_HOURS_VEHICLE; medium alert GARAGE_NIGHT_ANOMALY; medium alert AFTER_HOURS_VEHICLE; medium alert GARAGE_NIGHT_ANOMALY"
+   },
+   {
+    "id": "clip_video_36386-h0",
+    "level": 2,
+    "run_id": "clip_video_36386",
+    "t_end": "2026-06-01T02:00:00",
+    "t_start": "2026-06-01T02:00:00",
+    "text": "02:00: A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence. | A dark car drives through a parking lot at night with its taillights illuminated. | A dark red car drives along a curved road at night. | A dark red car with its brake lights illuminated is driving through a parking lot at night. | A dark red car drives through a parking lot at night. | A black car drives through a parking lot at night."
+   },
+   {
+    "id": "clip_video_36386-m0",
+    "level": 1,
+    "run_id": "clip_video_36386",
+    "t_end": "2026-06-01T02:00:00",
+    "t_start": "2026-06-01T02:00:00",
+    "text": "02:00: A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence. | A dark car drives through a parking lot at night with its taillights illuminated. | A dark red car drives along a curved road at night. | A dark red car with its brake lights illuminated is driving through a parking lot at night. | A dark red car drives through a parking lot at night. | A black car drives through a parking lot at night."
+   }
+  ],
+  "telemetry": [],
+  "visits": [
+   {
+    "entity_id": "e1",
+    "frame_id": "clip_video_36386-0016",
+    "id": "v1",
+    "run_id": "clip_video_36386",
+    "t_end": "2026-06-01T02:00:27",
+    "t_start": "2026-06-01T02:00:15",
+    "zone": "main_gate"
+   },
+   {
+    "entity_id": "e2",
+    "frame_id": "clip_video_36386-0017",
+    "id": "v2",
+    "run_id": "clip_video_36386",
+    "t_end": "2026-06-01T02:00:23",
+    "t_start": "2026-06-01T02:00:16",
+    "zone": "main_gate"
+   }
+  ]
+ }
+}

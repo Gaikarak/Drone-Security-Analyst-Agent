@@ -42,6 +42,27 @@ def test_blue_truck_does_not_merge_with_blue_car():
     assert truck.entity_id != car.entity_id
 
 
+def test_makeless_vehicles_merge_on_overlapping_colour():
+    resolver = EntityResolver([], visit_gap_s=1800)
+    first = resolver.resolve(_det(color="dark red"), T, "main_gate", "f1")
+    again = resolver.resolve(_det(color="red"), datetime(2026, 6, 1, 9, 0, 1), "main_gate", "f2")
+    assert first.entity_id == again.entity_id and len(resolver.visits) == 1
+
+
+def test_makeless_vehicles_with_different_colours_stay_apart():
+    resolver = EntityResolver([], visit_gap_s=1800)
+    red = resolver.resolve(_det(color="dark red"), T, "main_gate", "f1")
+    black = resolver.resolve(_det(color="black"), T, "main_gate", "f2")
+    assert red.entity_id != black.entity_id
+
+
+def test_makeless_vehicle_does_not_merge_with_known_make():
+    resolver = EntityResolver([], visit_gap_s=1800)
+    ford = resolver.resolve(_det(color="blue", make="Ford"), T, "main_gate", "f1")
+    plain = resolver.resolve(_det(color="blue"), T, "main_gate", "f2")
+    assert ford.entity_id != plain.entity_id
+
+
 def test_exact_plate_is_decisive():
     resolver = EntityResolver([], visit_gap_s=1800)
     first = resolver.resolve(_det(plate="ABC123", color="blue", make="Ford"), T, "main_gate", "f1")

@@ -1,16 +1,73 @@
 {
-  "source": "fixture",
-  "calls": 0,
+  "source": "data\\clips\\video-36386.mp4",
+  "gate": {
+    "frames_in": 28,
+    "frames_sent": 8,
+    "cache_hits": 0
+  },
+  "http_calls": 8,
   "captions": [
     {
-      "t": 0,
-      "caption": "A driveway with a light-colored sedan parked near a garage door.",
-      "labels": ["vehicle"]
+      "t": 0.0,
+      "caption": "A nighttime view of a paved area featuring a black metal gate, landscaping, and stacked materials behind a fence.",
+      "labels": [],
+      "confidence": 0.6
     },
     {
-      "t": 8,
-      "caption": "The same driveway is empty and the garage door is closed.",
-      "labels": []
+      "t": 15.0,
+      "caption": "A dark car drives through a parking lot at night with its taillights illuminated.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 16.0,
+      "caption": "A dark red car drives along a curved road at night.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 17.0,
+      "caption": "A dark red car with its brake lights illuminated is driving through a parking lot at night.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 20.0,
+      "caption": "A dark red car drives through a parking lot at night.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 24.0,
+      "caption": "A black car drives through a parking lot at night.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 25.0,
+      "caption": "A dark vehicle drives through a parking lot at night.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 26.0,
+      "caption": "A dark car drives away on a curved road at night.",
+      "labels": [
+        "vehicle"
+      ],
+      "confidence": 0.6
     }
   ]
 }

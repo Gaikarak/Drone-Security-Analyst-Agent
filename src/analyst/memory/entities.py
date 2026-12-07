@@ -155,6 +155,12 @@ def _meaningful_entity_attrs(entity: Entity) -> bool:
     return any(entity.attrs.get(key) for key in ("color", "make", "model", "plate"))
 
 
+def _colours_overlap(left: str | None, right: str | None) -> bool:
+    """'dark red' and 'red' are the same car under different light; 'black' and 'red' are not."""
+    a, b = set(_norm(left).split()), set(_norm(right).split())
+    return not a or not b or bool(a & b)
+
+
 def _attrs_compatible(detection: Detection, entity: Entity) -> bool:
     """Vehicles merge only when make agrees and color/model do not contradict, unless plates match."""
     det_plate = _norm(detection.attrs.get("plate"))
@@ -163,6 +169,13 @@ def _attrs_compatible(detection: Detection, entity: Entity) -> bool:
         return det_plate == ent_plate
     det_make = _norm(detection.attrs.get("make"))
     ent_make = _norm(entity.attrs.get("make"))
+    if not det_make and not ent_make:
+        # A vision model that never guesses a make: fall back to model and colour words.
+        left_model = _norm(detection.attrs.get("model"))
+        right_model = _norm(entity.attrs.get("model"))
+        if left_model and right_model and left_model != right_model:
+            return False
+        return _colours_overlap(detection.attrs.get("color"), entity.attrs.get("color"))
     if not det_make or not ent_make or det_make != ent_make:
         return False
     for key in ("model", "color"):

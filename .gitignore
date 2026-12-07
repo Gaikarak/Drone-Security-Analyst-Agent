@@ -5,6 +5,7 @@ __pycache__/
 node_modules/
 web/dist/
 data/llm_cache/
+data/clips/
 data/qdrant/
 data/demo.sqlite*
 .env

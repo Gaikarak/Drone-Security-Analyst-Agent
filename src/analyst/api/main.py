@@ -66,6 +66,13 @@ def create_app(
         for path in sorted(cfg.scenarios_dir.glob("s*.yaml")):
             document = yaml.safe_load(path.read_text(encoding="utf-8"))
             rows.append({"id": document["id"], "name": document["name"], "day": document["day"]})
+        listed = {row["id"] for row in rows}
+        for run in indexer.list_runs():
+            if run["run_id"] in listed:
+                continue
+            first = indexer.search_frames(run["run_id"], limit=1)
+            day = first[0].ts.date().isoformat() if first else ""
+            rows.append({"id": run["run_id"], "name": f"Clip run: {run['run_id']}", "day": day})
         return rows
 
     @app.get("/runs")

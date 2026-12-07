@@ -18,18 +18,24 @@ class EntityResolver:
         self.sightings: list[Sighting] = []
         self.visits: list[Visit] = []
         self._open: dict[str, Visit] = {}
+        self._claimed: dict[str, set[str]] = {}
         self._entity_seq = 0
         self._sight_seq = 0
         self._visit_seq = 0
 
-    def resolve(self, detection: Detection, ts: datetime, zone: str, frame_id: str) -> Entity:
+    def resolve(
+        self, detection: Detection, ts: datetime, zone: str, frame_id: str, peers: int = 1
+    ) -> Entity:
+        """peers = how many detections of this label the same frame holds; one entity can only be one of them."""
         zone_name = detection.zone or zone
-        entity = self._match(detection, ts)
+        claimed = self._claimed.setdefault(frame_id, set())
+        entity = self._match(detection, ts, claimed, peers)
         if entity is None:
             entity = self._create(detection, ts)
             self._open_visit(entity, zone_name, ts, frame_id)
         else:
             self._touch(entity, detection, ts, zone_name, frame_id)
+        claimed.add(entity.entity_id)
         self._sight_seq += 1
         self.sightings.append(
             Sighting(
@@ -47,7 +53,7 @@ class EntityResolver:
     def sightings_for(self, entity_id: str) -> list[Sighting]:
         return [row for row in self.sightings if row.entity_id == entity_id]
 
-    def _match(self, detection: Detection, ts: datetime) -> Entity | None:
+    def _match(self, detection: Detection, ts: datetime, claimed: set[str], peers: int = 1) -> Entity | None:
         plate = _norm(detection.attrs.get("plate"))
         if plate:
             for entity in self.entities:
@@ -58,13 +64,17 @@ class EntityResolver:
                 entity
                 for entity in self.entities
                 if entity.type == "person"
+                and entity.entity_id not in claimed
                 and not _meaningful_entity_attrs(entity)
                 and (ts - entity.last_seen).total_seconds() <= self.visit_gap_s
             ]
-            if len(recent) == 1:
+            # With several people in one frame and nothing to tell them apart, take them in order.
+            if len(recent) == 1 or (peers > 1 and recent):
                 return recent[0]
             return None
         for entity in self.entities:
+            if entity.entity_id in claimed:
+                continue
             if entity.type == detection.label and _attrs_compatible(detection, entity):
                 return entity
         return None

@@ -2,6 +2,7 @@
 
 import asyncio
 import hashlib
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -172,9 +173,10 @@ async def _consume_frame(
             obs.detections = []
             obs.activities = []
         scene.apply_observation_meta(obs)
+        label_counts = Counter(item.label for item in obs.detections)
         for detection in obs.detections:
             zone = detection.zone or frame.zone or "property"
-            entity = resolver.resolve(detection, frame.ts, zone, frame.frame_id)
+            entity = resolver.resolve(detection, frame.ts, zone, frame.frame_id, peers=label_counts[detection.label])
             scene.note_entity(
                 entity.entity_id,
                 entity.type,

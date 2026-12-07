@@ -237,25 +237,38 @@ class RuleEngine:
         for rule in self.rules:
             if rule.get("type") != "activity_match":
                 continue
-            wanted = {item.lower() for item in rule["when"]["activity_any"]}
-            seen: set[tuple[str, str]] = set()
-            for hit in state.recent_activities(within_s=5, ts=ts):
-                if hit.name.lower() not in wanted:
+            when = rule["when"]
+            wanted = {item.lower() for item in when["activity_any"]}
+            need = int(when.get("min_hits", 1))
+            by_zone: dict[str | None, list] = {}
+            for hit in state.recent_activities(within_s=float(when.get("window_s", 5)), ts=ts):
+                if hit.name.lower() in wanted:
+                    by_zone.setdefault(hit.zone, []).append(hit)
+            for zone, hits in by_zone.items():
+                frames: dict[str, object] = {}
+                for hit in hits:
+                    frames.setdefault(hit.frame_id, hit)
+                if len(frames) < need:
                     continue
-                marker = (hit.name, hit.zone or "")
-                if marker in seen:
-                    continue
-                seen.add(marker)
+                ordered = list(frames.values())
+                trigger = ordered[need - 1]
+                names = sorted({hit.name for hit in hits})
+                detail = (
+                    f"Activity '{names[0]}' observed."
+                    if len(names) == 1 and need == 1
+                    else f"Activity {', '.join(repr(n) for n in names)} seen in {len(frames)} frames within "
+                    f"{when.get('window_s', 5)}s."
+                )
                 drafts.append(
                     self._draft(
                         rule_id=rule["id"],
                         severity=rule["severity"],
-                        ts=hit.ts,
+                        ts=trigger.ts,
                         entity_id=None,
-                        zone=hit.zone,
-                        detail=f"Activity '{hit.name}' observed.",
-                        evidence=[hit.frame_id],
-                        dedupe_key=f"{rule['id']}|activity|{hit.zone or ''}",
+                        zone=zone,
+                        detail=detail,
+                        evidence=list(frames)[:8],
+                        dedupe_key=f"{rule['id']}|activity|{zone or ''}",
                     )
                 )
         return drafts

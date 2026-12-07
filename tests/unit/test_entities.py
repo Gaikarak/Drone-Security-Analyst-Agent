@@ -63,6 +63,30 @@ def test_makeless_vehicle_does_not_merge_with_known_make():
     assert ford.entity_id != plain.entity_id
 
 
+def _person(**attrs):
+    from analyst.models import Detection
+
+    return Detection(label="person", attrs=attrs, zone="perimeter_fence")
+
+
+def test_two_people_in_one_frame_are_two_entities_and_stay_two():
+    resolver = EntityResolver([], visit_gap_s=1800)
+    for second in range(3):
+        ts = datetime(2026, 6, 1, 2, 0, second)
+        for _ in range(2):
+            resolver.resolve(_person(color="black"), ts, "perimeter_fence", f"f{second}", peers=2)
+    assert len(resolver.entities) == 2
+
+
+def test_two_unremarkable_people_are_two_entities_and_stay_two():
+    resolver = EntityResolver([], visit_gap_s=1800)
+    for second in range(3):
+        ts = datetime(2026, 6, 1, 2, 0, second)
+        for _ in range(2):
+            resolver.resolve(_person(), ts, "perimeter_fence", f"f{second}", peers=2)
+    assert len(resolver.entities) == 2
+
+
 def test_exact_plate_is_decisive():
     resolver = EntityResolver([], visit_gap_s=1800)
     first = resolver.resolve(_det(plate="ABC123", color="blue", make="Ford"), T, "main_gate", "f1")

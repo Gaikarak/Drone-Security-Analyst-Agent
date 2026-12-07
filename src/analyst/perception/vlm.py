@@ -42,9 +42,28 @@ OBSERVATION_SCHEMA = {
 PROMPT = (
     "Describe this security-camera frame. Reply with JSON only. "
     "caption: one sentence. detections: each person or vehicle with label, color, make, model "
-    "(empty string when unknown; never guess a make). activities: only 'smoke', 'fire' or 'flames' "
-    "if clearly visible. You do not decide alerts."
+    "(empty string when unknown; never guess a make). activities: list any of these that you can see "
+    "happening, otherwise leave it empty: 'smoke', 'fire', 'flames', "
+    "'climbing' (someone climbing or scaling a wall, fence or gate), "
+    "'forced_entry' (someone prying, cutting or breaking a door, window, lock or gate). "
+    "You do not decide alerts."
 )
+
+# The rule engine only ever sees this closed vocabulary; free text from a model never reaches it.
+KNOWN_ACTIVITIES = {"smoke", "fire", "flames", "climbing", "forced_entry"}
+ACTIVITY_ALIASES = {
+    "climb": "climbing", "climbs": "climbing", "scaling": "climbing", "scale": "climbing",
+    "scaling_wall": "climbing", "climbing_fence": "climbing", "climbing_wall": "climbing",
+    "prying": "forced_entry", "pry": "forced_entry", "breaking_in": "forced_entry",
+    "break_in": "forced_entry", "forcing": "forced_entry", "cutting": "forced_entry",
+    "forced_entry_attempt": "forced_entry", "tampering": "forced_entry",
+}
+
+
+def normalise_activity(name: str) -> str | None:
+    key = "_".join(name.strip().lower().replace("-", " ").split())
+    key = ACTIVITY_ALIASES.get(key, key)
+    return key if key in KNOWN_ACTIVITIES else None
 
 
 class VlmDetection(BaseModel):
@@ -83,7 +102,7 @@ def to_observation(parsed: VlmObservation) -> Observation:
             if value.strip():
                 attrs[key] = value.strip()
         detections.append(Detection(label=label, attrs=attrs, confidence=0.6))
-    activities = [name.strip().lower() for name in parsed.activities if name.strip()]
+    activities = list(dict.fromkeys(a for a in map(normalise_activity, parsed.activities) if a))
     return Observation(
         caption=parsed.caption.strip(),
         detections=detections,

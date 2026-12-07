@@ -1,0 +1,98 @@
+{
+  "source": "data\\clips\\video-32678.mp4",
+  "gate": {
+    "frames_in": 52,
+    "frames_sent": 10,
+    "cache_hits": 10
+  },
+  "http_calls": 0,
+  "captions": [
+    {
+      "t": 0.0,
+      "caption": "The security camera frame is completely black with no visible content.",
+      "labels": [],
+      "confidence": 0.6
+    },
+    {
+      "t": 1.0009008107296566,
+      "caption": "Two people dressed in black are standing together on a concrete surface at night.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 2.0018016214593133,
+      "caption": "Two individuals dressed in black are standing by a white wall, with one bending down to manipulate the bottom corner of the structure.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 3.00270243218897,
+      "caption": "Two people dressed in black crouch near a white wall at night.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 5.004504053648284,
+      "caption": "Two people in dark clothing crouch near a wall.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 6.00540486437794,
+      "caption": "Two people dressed in black are crouching near a wall on a concrete patio.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 7.006305675107597,
+      "caption": "Two individuals dressed in dark clothing are crouching beside a white wall and gate structure.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 8.007206485837253,
+      "caption": "Two people dressed in black are crouching near a white gate structure.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 9.00810729656691,
+      "caption": "Two people dressed in black are standing near the corner of a building at night.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "t": 10.009008107296568,
+      "caption": "Two individuals dressed in dark clothing are seen on a concrete surface next to a wall, with one appearing to scale it.",
+      "labels": [
+        "person",
+        "person"
+      ],
+      "confidence": 0.6
+    }
+  ]
+}

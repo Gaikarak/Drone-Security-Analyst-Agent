@@ -52,7 +52,8 @@ class CachedClipPerceiver:
             self.cache_hits += 1
             return self.last
         if self.last is not None:
-            return self.last.model_copy(update={"scene_changed": False})
+            # Activities are events seen in one frame; never replay them onto frames the VLM did not see.
+            return self.last.model_copy(update={"scene_changed": False, "activities": []})
         return low_confidence("no cached caption")
 
 
@@ -63,10 +64,13 @@ def main() -> None:
     parser.add_argument("--day", default="2026-06-01")
     parser.add_argument("--start", default="02:00:00")
     parser.add_argument("--zone", default="main_gate")
+    parser.add_argument("--until", type=float, default=None, help="only use the first N seconds (the captioned span)")
     args = parser.parse_args()
 
     run_id = args.run_id or "clip_" + "".join(c if c.isalnum() else "_" for c in args.video.stem.lower())
     frames = sample_frames(args.video)
+    if args.until is not None:
+        frames = [row for row in frames if row[0] <= args.until]
     if not frames:
         sys.exit("no frames sampled (missing file or opencv not installed)")
 

@@ -3,9 +3,9 @@
   "gate": {
     "frames_in": 28,
     "frames_sent": 8,
-    "cache_hits": 0
+    "cache_hits": 8
   },
-  "http_calls": 8,
+  "http_calls": 0,
   "captions": [
     {
       "t": 0.0,

@@ -83,6 +83,32 @@ def get_summary(indexer: Indexer, run_id: str, level: int = 3) -> str:
     return "" if summary is None else summary.text
 
 
+def run_context(indexer: Indexer, run_id: str, max_frames: int = 60) -> dict:
+    """Compact, read-only snapshot of a run for the LLM. Only processed frames, repeated captions dropped."""
+    frames = sorted(indexer.search_frames(run_id, "", limit=2000, semantic=False), key=lambda f: f.ts)
+    kept: list[dict] = []
+    last_caption = None
+    for frame in frames:
+        if frame.gated or frame.caption == last_caption:
+            continue
+        last_caption = frame.caption
+        kept.append(
+            {
+                "frame_id": frame.frame_id,
+                "ts": frame.ts.isoformat(timespec="seconds"),
+                "zone": frame.zone,
+                "caption": frame.caption,
+            }
+        )
+    return {
+        "summary": get_summary(indexer, run_id, 3),
+        "alerts": list_alerts(indexer, run_id),
+        "entities": entity_timeline(indexer, run_id),
+        "frames": kept[:max_frames],
+        "frame_count": len(frames),
+    }
+
+
 def query_events(indexer: Indexer, run_id: str) -> dict:
     return {
         "visits": entity_timeline(indexer, run_id),

@@ -30,6 +30,7 @@ class AskRequest(BaseModel):
     run_id: str
     question: str
     rephrase: bool = False
+    deep: bool = False
 
 
 def create_app(
@@ -151,9 +152,20 @@ def create_app(
         _require_run(indexer, body.run_id)
         client = None
         key = os.environ.get("OPENROUTER_API_KEY")
-        if body.rephrase and key:
+        if (body.rephrase or body.deep) and key:
             client = OpenRouterClient(key, cfg.root / "data" / "llm_cache")
-        return ask(indexer, body.run_id, body.question, client).model_dump()
+        return ask(indexer, body.run_id, body.question, client, deep=body.deep).model_dump()
+
+    @app.get("/runs/{run_id}/frames/{frame_id}/image")
+    def frame_image(run_id: str, frame_id: str) -> FileResponse:
+        _require_run(indexer, run_id)
+        allowed = (cfg.root / "data" / "clips").resolve()
+        for frame in indexer.search_frames(run_id, q="", limit=2000, semantic=False):
+            if frame.frame_id == frame_id and frame.image_path:
+                path = Path(frame.image_path).resolve()
+                if path.is_file() and path.is_relative_to(allowed):
+                    return FileResponse(path, media_type="image/jpeg")
+        raise HTTPException(status_code=404, detail="No image for that frame")
 
     @app.get("/stream")
     def stream(run_id: str, pace_ms: int = Query(0, ge=0, le=5000)) -> StreamingResponse:

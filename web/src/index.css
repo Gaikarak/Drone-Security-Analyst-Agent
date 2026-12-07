@@ -3,12 +3,105 @@
 @tailwind utilities;
 
 html, body, #root { height: 100%; }
-body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #cbd5e1;
+  background-color: #04070b;
+  background-image:
+    radial-gradient(1100px 520px at 15% -10%, rgba(34, 211, 238, 0.12), transparent 60%),
+    radial-gradient(900px 480px at 100% 100%, rgba(59, 130, 246, 0.1), transparent 60%),
+    linear-gradient(rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
+  background-size: auto, auto, 40px 40px, 40px 40px;
+  background-attachment: fixed;
+}
+
+* { scrollbar-width: thin; scrollbar-color: rgba(34, 211, 238, 0.3) transparent; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(34, 211, 238, 0.28); border-radius: 4px; }
 
 @layer components {
-  .panel { @apply rounded-lg border border-ink-700 bg-ink-900; }
-  .panel-title { @apply px-3 py-2 text-xs font-semibold uppercase tracking-wider text-slate-400 border-b border-ink-700; }
-  .chip { @apply inline-flex items-center rounded border border-ink-600 bg-ink-800 px-1.5 py-0.5 font-mono text-[11px] text-slate-300; }
-  .btn { @apply rounded border border-ink-600 bg-ink-800 px-3 py-1.5 text-sm text-slate-200 hover:bg-ink-700 disabled:opacity-40; }
-  .field { @apply rounded border border-ink-600 bg-ink-950 px-2 py-1.5 text-sm text-slate-200 placeholder:text-slate-500 focus:outline-none focus:ring-1 focus:ring-sky-500; }
+  .panel {
+    @apply relative rounded-md border border-hud/20 bg-ink-900/70 backdrop-blur-sm;
+    box-shadow: inset 0 0 40px rgba(34, 211, 238, 0.03), 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+  .panel::before,
+  .panel::after {
+    content: "";
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    pointer-events: none;
+    border-color: rgba(34, 211, 238, 0.85);
+    z-index: 20;
+  }
+  .panel::before { top: -1px; left: -1px; border-top: 2px solid; border-left: 2px solid; border-top-left-radius: 6px; }
+  .panel::after { bottom: -1px; right: -1px; border-bottom: 2px solid; border-right: 2px solid; border-bottom-right-radius: 6px; }
+
+  .panel-title {
+    @apply flex items-center gap-2 border-b border-hud/15 px-3 py-2 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-hud;
+  }
+  .panel-title::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: #22d3ee;
+    box-shadow: 0 0 8px #22d3ee;
+    transform: rotate(45deg);
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-sm border border-hud/25 bg-hud/5 px-1.5 py-0.5 font-mono text-[11px] text-hud-glow;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded border border-hud/30 bg-hud/5 px-3 py-1.5 font-mono text-xs uppercase tracking-wider text-hud-glow transition hover:border-hud hover:bg-hud/15 disabled:opacity-40;
+  }
+  .btn:hover:not(:disabled) { box-shadow: 0 0 14px rgba(34, 211, 238, 0.35); }
+  .btn-primary { @apply border-hud bg-hud/20 text-white; }
+  .field {
+    @apply rounded border border-hud/25 bg-ink-950/80 px-2 py-1.5 text-sm text-slate-200 placeholder:text-slate-600 focus:border-hud focus:outline-none focus:ring-1 focus:ring-hud/60;
+  }
+  .label { @apply font-mono text-[10px] uppercase tracking-[0.2em] text-slate-500; }
+  .tab {
+    @apply flex-1 border-b-2 border-transparent px-2 py-2 font-mono text-[11px] uppercase tracking-[0.16em] text-slate-500 transition hover:text-hud-glow;
+  }
+  .tab[aria-selected="true"] { @apply border-hud text-hud; text-shadow: 0 0 10px rgba(34, 211, 238, 0.6); }
+}
+
+.scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.16) 0 1px, transparent 1px 3px);
+}
+.scanbar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 28%;
+  pointer-events: none;
+  z-index: 6;
+  background: linear-gradient(to bottom, transparent, rgba(34, 211, 238, 0.07), transparent);
+  animation: scan 6s linear infinite;
+}
+
+@keyframes sweep { to { transform: rotate(360deg); } }
+@keyframes blink { 50% { opacity: 0.25; } }
+@keyframes scan { from { transform: translateY(-120%); } to { transform: translateY(420%); } }
+@keyframes alertpulse {
+  0%, 100% { box-shadow: inset 0 0 0 2px rgba(255, 59, 92, 0.95), inset 0 0 40px rgba(255, 59, 92, 0.25); }
+  50% { box-shadow: inset 0 0 0 2px rgba(255, 59, 92, 0.4), inset 0 0 80px rgba(255, 59, 92, 0.45); }
+}
+@keyframes ping-soft { 0% { transform: scale(0.6); opacity: 0.9; } 100% { transform: scale(2.4); opacity: 0; } }
+
+.animate-sweep { animation: sweep 4s linear infinite; }
+.animate-blink { animation: blink 1.2s steps(2, start) infinite; }
+.animate-alertpulse { animation: alertpulse 1.4s ease-in-out infinite; }
+.animate-ping-soft { animation: ping-soft 1.8s ease-out infinite; transform-origin: center; transform-box: fill-box; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sweep, .animate-blink, .animate-alertpulse, .animate-ping-soft, .scanbar { animation: none; }
 }

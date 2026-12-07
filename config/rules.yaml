@@ -26,6 +26,10 @@ rules:
     type: activity_match
     when: {activity_any: [smoke, fire, flames]}
     severity: critical
+  - id: INTRUSION_ATTEMPT
+    type: activity_match
+    when: {activity_any: [climbing, forced_entry], min_hits: 2, window_s: 10}
+    severity: critical
   - id: DRONE_BATTERY_LOW
     type: telemetry_threshold
     when: {metric: battery, below: 15}

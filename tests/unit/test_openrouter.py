@@ -109,6 +109,13 @@ def test_vlm_maps_to_observation(tmp_path):
     assert obs.confidence >= 0.4
 
 
+def test_activity_vocabulary_is_closed_and_aliases_are_normalised():
+    from analyst.perception.vlm import VlmObservation, to_observation
+
+    parsed = VlmObservation(caption="x", activities=["Scaling", "prying", "forced_entry", "Smoke", "dancing", ""])
+    assert to_observation(parsed).activities == ["climbing", "forced_entry", "smoke"]
+
+
 def test_bad_json_retries_once_then_low_confidence_without_detections(tmp_path):
     fake = Fake(_reply("not json at all"), _reply({"caption": "", "detections": "oops"}))
     obs = _perceive(_client(tmp_path, fake))

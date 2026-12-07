@@ -32,9 +32,10 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--video", type=Path, default=None)
     parser.add_argument("--max-calls", type=int, default=12)
+    parser.add_argument("--out", type=Path, default=ROOT / "data" / "clip_observations.json")
     args = parser.parse_args()
 
-    out = ROOT / "data" / "clip_observations.json"
+    out = args.out
     out.parent.mkdir(parents=True, exist_ok=True)
     fixture = ROOT / "data" / "clip_observations.fixture.json"
     key = os.environ.get("OPENROUTER_API_KEY")
@@ -64,7 +65,10 @@ def main() -> None:
             payload = client.complete_json(prompt, OBSERVATION_SCHEMA, jpeg, validator=validate_payload)
             observation = to_observation(validate_payload(payload))
             caption, labels, confidence = observation.caption, [d.label for d in observation.detections], 0.6
-        except (OfflineError, BudgetError, RuntimeError, ValueError) as exc:
+        except (OfflineError, BudgetError) as exc:
+            print(f"stopping at t={stamp:.0f}s: {exc}")
+            break
+        except (RuntimeError, ValueError) as exc:
             caption, labels, confidence = f"Unparsed vision response ({type(exc).__name__})", [], 0.2
         sent += 1
         cache_hits += int(cached)

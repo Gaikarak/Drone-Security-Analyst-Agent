@@ -1,4 +1,6 @@
 .venv
+.env
+data/clips
 web/node_modules
 web/dist
 data/demo.sqlite*

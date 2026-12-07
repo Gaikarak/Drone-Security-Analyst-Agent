@@ -40,6 +40,13 @@ def export(db_path: Path, run_ids: list[str]) -> None:
             source = Path(row["image_path"])
             shutil.copyfile(source, target / source.name)
             row["image_path"] = f"data/clip_runs/frames/{run_id}/{source.name}"
+        relative = {Path(row["image_path"]).name: row["image_path"] for row in run["frames"]}
+        for row in run["events"]:  # replayed stream events carry the frame path too
+            payload = json.loads(row["payload"])
+            frame = payload.get("frame")
+            if frame and frame.get("image_path"):
+                frame["image_path"] = relative.get(Path(frame["image_path"]).name, "")
+            row["payload"] = json.dumps(payload)
         bundle[run_id] = run
         print(f"{run_id}: {len(run['frames'])} frames, {len(run['alerts'])} alerts")
     conn.close()
@@ -59,6 +66,12 @@ def import_runs(indexer, root: Path = ROOT) -> list[str]:
             for row in run[table]:
                 if table == "frames":
                     row = {**row, "image_path": str((root / row["image_path"]).resolve())}
+                if table == "events":
+                    payload = json.loads(row["payload"])
+                    frame = payload.get("frame")
+                    if frame and frame.get("image_path"):
+                        frame["image_path"] = str((root / frame["image_path"]).resolve())
+                    row = {**row, "payload": json.dumps(payload)}
                 cols = ", ".join(row)
                 marks = ", ".join("?" for _ in row)
                 indexer.conn.execute(f"INSERT INTO {table} ({cols}) VALUES ({marks})", list(row.values()))

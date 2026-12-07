@@ -159,11 +159,11 @@ def create_app(
     @app.get("/runs/{run_id}/frames/{frame_id}/image")
     def frame_image(run_id: str, frame_id: str) -> FileResponse:
         _require_run(indexer, run_id)
-        allowed = (cfg.root / "data" / "clips").resolve()
+        allowed = [(cfg.root / "data" / name).resolve() for name in ("clips", "clip_runs")]
         for frame in indexer.search_frames(run_id, q="", limit=2000, semantic=False):
             if frame.frame_id == frame_id and frame.image_path:
                 path = Path(frame.image_path).resolve()
-                if path.is_file() and path.is_relative_to(allowed):
+                if path.is_file() and any(path.is_relative_to(root) for root in allowed):
                     return FileResponse(path, media_type="image/jpeg")
         raise HTTPException(status_code=404, detail="No image for that frame")
 

@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [dev, main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - name: Install
+        run: pip install -r requirements-dev.txt
+      - name: Lint
+        run: ruff check .
+      - name: Tests (offline, no API calls)
+        shell: bash
+        run: python -m pytest -v -ra 2>&1 | tee test-run.txt
+      - name: Scenario results (expected vs actual alerts)
+        shell: bash
+        run: python scripts/results_table.py | tee scenario-results.md
+      - name: Publish to the job summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### Scenario results (Python ${{ matrix.python-version }})"
+            cat scenario-results.md
+            echo "### Test run"
+            echo '```'
+            tail -n 40 test-run.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-py${{ matrix.python-version }}
+          path: |
+            test-run.txt
+            scenario-results.md

@@ -50,7 +50,7 @@ jobs:
             tail -n 40 test-run.txt
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: results-py${{ matrix.python-version }}

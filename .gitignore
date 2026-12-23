@@ -9,3 +9,4 @@ data/clips/
 data/qdrant/
 data/demo.sqlite*
 .env
+data/clip_runs/frames/

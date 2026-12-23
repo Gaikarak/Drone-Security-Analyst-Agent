@@ -1,4 +1,6 @@
-"""The two real-video runs ship as frozen rows + frames and load without a key, a cache or a network."""
+"""The two real-video runs ship as frozen rows and load without a key, a cache or a network.
+
+The source footage belongs to a third party, so the frames are not redistributed."""
 
 import sys
 
@@ -30,7 +32,7 @@ def test_import_restores_both_clip_runs(indexer):
     assert indexer.vectors.count() > 0
 
 
-def test_clip_frames_are_served_from_the_bundle(tmp_path):
+def test_clip_frames_without_the_source_video_return_404(tmp_path):
     app = create_app(AppConfig(), db_path=str(tmp_path / "t.sqlite"), vector_path=":memory:", auto_seed=True)
     import_runs(app.state.indexer, ROOT)
     client = TestClient(app)
@@ -38,4 +40,4 @@ def test_clip_frames_are_served_from_the_bundle(tmp_path):
     frames = client.get("/runs/clip_video_32678/frames").json()
     first = frames[0]["frame_id"] if isinstance(frames, list) else frames["frames"][0]["frame_id"]
     reply = client.get(f"/runs/clip_video_32678/frames/{first}/image")
-    assert reply.status_code == 200 and reply.headers["content-type"] == "image/jpeg"
+    assert reply.status_code == 404  # no frame file in the repository

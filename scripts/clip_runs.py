@@ -1,7 +1,8 @@
 """Export the real-video runs to committed files and import them into a fresh demo database.
 
 Why: data/clips and data/llm_cache are gitignored (large, key-dependent), so a Docker/Render build cannot re-run the clips.
-`export` freezes the stored run rows plus the 1 fps frames into data/clip_runs/; `import_runs` replays them with zero
+`export` freezes the stored run rows into data/clip_runs/ (frames are copied beside them but are git-ignored,
+because footage is usually not ours to redistribute); `import_runs` replays them with zero
 network calls. The rows are exactly what the pipeline produced locally, so no alert is created here (rule 1).
 
 Usage: python scripts/clip_runs.py export clip_video_36386 clip_video_32678

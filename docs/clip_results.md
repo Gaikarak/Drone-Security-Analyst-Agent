@@ -1,8 +1,9 @@
 # Real-video test results
 
 Both clips ran through the same pipeline as the scripted scenarios (entities, rules, summaries). Alerts come only from
-`rules/engine.py`; the VLM supplied captions, detections and activity tags. Frozen in `data/clip_runs/` and loaded by
-`scripts/seed_demo.py`, so the deployed demo needs no key to show them. Virtual clock 2026-06-01 from 02:00:00 (night).
+`rules/engine.py`; the VLM supplied captions, detections and activity tags. The extracted rows are frozen in
+`data/clip_runs/` and loaded by `scripts/seed_demo.py`, so the demo needs no key to show them. The source footage
+belongs to a third party and is not included. Virtual clock 2026-06-01 from 02:00:00 (night).
 
 | Run id | Source | Frames (1 fps) | Entities | Alerts |
 |---|---|---|---|---|

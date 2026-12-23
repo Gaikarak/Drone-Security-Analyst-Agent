@@ -22,3 +22,5 @@ Docs: [spec](docs/spec.md) · [architecture](docs/architecture.md) · [ADRs](doc
 - CI runs lint and all offline tests on every push (Python 3.11 and 3.12) and prints the scenario table in the job summary.
 - [Scenario results](docs/proof/scenario-results.md): ten scripted scenarios, each with its expected alerts, the alerts the rule engine actually raised, the evidence frames and a match column (10 of 10 match).
 - [Recorded local test run](docs/proof/test-run.txt): 90 passed.
+
+<a href="https://github.com/Gaikarak"><img src="https://raw.githubusercontent.com/Gaikarak/relapse/main/docs/images/signature.svg" alt="Designed and developed by Ak" width="260"></a>

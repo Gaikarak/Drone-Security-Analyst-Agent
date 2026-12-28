@@ -7,7 +7,7 @@ COPY web/ ./
 RUN npm run build
 
 # Stage 2: Python 3.11 runtime. No model key is baked in; OPENROUTER_API_KEY is only read at run time.
-FROM python:3.11-slim
+FROM python:3.13-slim
 WORKDIR /app
 ENV PYTHONUNBUFFERED=1 FASTEMBED_CACHE_PATH=/models PORT=8000 EMBEDDER=fast
 
